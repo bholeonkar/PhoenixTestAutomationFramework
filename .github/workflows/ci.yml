@@ -1,10 +1,10 @@
 name: Phoenix Test Automation workflow 
 
-on:
-  push:
-    branches: [ "master" ]
-  pull_request:
-    branches: [ "master" ]
+#on:
+  #push:
+    #branches: [ "master" ]
+  #pull_request:
+    #branches: [ "master" ]
 
 # ADD THIS BLOCK TO FIX THE 403 ERROR
 permissions:
